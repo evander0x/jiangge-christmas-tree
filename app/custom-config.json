@@ -1,0 +1,33 @@
+{
+  "theme": "ice",
+  "defaultShape": "tree",
+  "lighting": {
+    "photoCount": 3,
+    "treeBrightness": 110,
+    "cloudBrightness": 115,
+    "twinkle": 125,
+    "glow": 115
+  },
+  "photos": [
+    {
+      "src": "/photos/1.jpg",
+      "title": "雪夜共伞"
+    },
+    {
+      "src": "/photos/0.jpg",
+      "title": "树下对望"
+    },
+    {
+      "src": "/photos/2.jpg",
+      "title": "掌心的星星"
+    }
+  ],
+  "configVersion": "jiangge-03",
+  "brandTitle": "圣诞快乐",
+  "brandSubtitle": "jiangge-christmas-tree",
+  "pageTitle": "圣诞快乐",
+  "edition": "MERRY CHRISTMAS",
+  "headline": "圣诞快乐",
+  "subtitle": "张开双手，放飞一片星河。\n轻轻一捏，找回一段回忆。",
+  "footerTagline": "JIANGGE  ·  CHRISTMAS TREE"
+}

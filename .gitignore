@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+cine/shots/
+cine/score.pcm
+cine/*.mp4
